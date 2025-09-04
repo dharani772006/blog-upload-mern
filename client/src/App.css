@@ -1,0 +1,21 @@
+/* client/src/App.css */
+
+.app-container {
+  padding: 2rem;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.app-container.light {
+  background-color: #ffffff;
+  color: #222;
+}
+
+.app-container.dark {
+  background-color: #121212;
+  color: #f0f0f0;
+}
+
+header, footer {
+  text-align: center;
+  margin-bottom: 2rem;
+}

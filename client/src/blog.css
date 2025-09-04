@@ -1,0 +1,12 @@
+.blog-container {
+  padding: 2rem;
+}
+
+.blog-post {
+  margin-bottom: 2rem;
+  padding: 1rem;
+  border-radius: 8px;
+  background-color: var(--card-bg);
+  color: var(--text-color);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}

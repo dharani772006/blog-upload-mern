@@ -1,0 +1,32 @@
+{
+  "editor": {
+    "titleLabel": {
+      "en": "Post Title",
+      "ta": "பதிவின் தலைப்பு"
+    },
+    "contentLabel": {
+      "en": "Content",
+      "ta": "உள்ளடக்கம்"
+    },
+    "submitButton": {
+      "en": "Publish",
+      "ta": "வெளியிடவும்"
+    },
+    "titleRequired": {
+      "en": "Title is required.",
+      "ta": "தலைப்பு தேவை."
+    },
+    "contentRequired": {
+      "en": "Content is required.",
+      "ta": "உள்ளடக்கம் தேவை."
+    },
+    "postSuccess": {
+      "en": "Post published successfully!",
+      "ta": "பதிவு வெற்றிகரமாக வெளியிடப்பட்டது!"
+    },
+    "postError": {
+      "en": "Failed to publish post.",
+      "ta": "பதிவை வெளியிட முடியவில்லை."
+    }
+  }
+}
