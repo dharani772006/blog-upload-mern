@@ -1,0 +1,30 @@
+/* client/src/components/LanguageToggle.css */
+
+.language-toggle {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin: 1rem auto;
+}
+
+.language-toggle button {
+  padding: 0.5rem 1rem;
+  border: 2px solid var(--text-color);
+  background-color: transparent;
+  color: var(--text-color);
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.language-toggle button:hover {
+  background-color: var(--text-color);
+  color: var(--bg-color);
+  transform: scale(1.05);
+}
+
+.language-toggle button.active {
+  background-color: var(--text-color);
+  color: var(--bg-color);
+}
